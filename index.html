@@ -374,184 +374,699 @@ const SCALE_SCORE_MAPS = {
  * CONFIGURAÇÃO DAS PERGUNTAS (DINÂMICO)
  **************************************************************/
 const FORM_QUESTIONS = [
- {
-  name:"1",
-  section:"Trauma — Exposição",
-  type:"radio",
-  text:"Exposição direta a evento com ameaça real de morte, lesão grave ou violência sexual?",
-  options:YNP,
-  scale:"YNP"
-},
-{
-  name:"2",
-  section:"Trauma — Exposição",
-  type:"radio",
-  text:"Testemunhou pessoalmente evento traumático grave envolvendo outra pessoa?",
-  options:YNP,
-  scale:"YNP"
-},
-{
-  name:"3",
-  section:"Trauma — Exposição",
-  type:"radio",
-  text:"Soube que um evento traumático violento ocorreu com familiar ou pessoa próxima?",
-  options:YNP,
-  scale:"YNP"
-},
+  {
+    name: "1",
+    type: "radio",
+    section: "TEPT — Exposição ao Trauma",
+    text: "Você já viveu diretamente uma situação em que sua vida, integridade física ou segurança sexual esteve seriamente ameaçada?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "2",
+    type: "radio",
+    section: "TEPT — Exposição ao Trauma",
+    text: "Você já sofreu diretamente violência física grave, ameaça de morte, acidente grave, assalto violento, abuso sexual, violência sexual ou outra situação extrema de perigo?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "3",
+    type: "radio",
+    section: "TEPT — Exposição ao Trauma",
+    text: "Você já presenciou uma situação em que outra pessoa sofreu morte, ameaça de morte, ferimento grave ou violência sexual?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "4",
+    type: "radio",
+    section: "TEPT — Exposição ao Trauma",
+    text: "Você já soube que uma pessoa muito próxima sofreu morte violenta, acidente grave, ameaça de morte, ferimento grave ou violência sexual?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "5",
+    type: "radio",
+    section: "TEPT — Exposição ao Trauma",
+    text: "Você já foi exposto repetidamente a detalhes muito fortes de mortes, violência, abuso, acidentes graves ou sofrimento extremo por causa do seu trabalho ou função?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "6",
+    type: "radio",
+    section: "TEPT — Exposição ao Trauma",
+    text: "O evento traumático envolveu ameaça real ou percebida de morte, ferimento grave, violência sexual ou perda extrema de segurança física?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "7",
+    type: "radio",
+    section: "TEPT — Exposição ao Trauma",
+    text: "Após esse evento, você sentiu medo intenso, desespero, horror, congelamento emocional ou sensação de que não conseguiria escapar?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"4",
-  section:"TEPT — Reexperiência",
-  type:"radio",
-  text:"Lembranças intrusivas e recorrentes do evento traumático?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
-{
-  name:"5",
-  section:"TEPT — Reexperiência",
-  type:"radio",
-  text:"Pesadelos ou sonhos angustiantes relacionados ao evento?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
-{
-  name:"6",
-  section:"TEPT — Reexperiência",
-  type:"radio",
-  text:"Sensação intensa de reviver o evento (flashbacks)?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
+  {
+    name: "8",
+    type: "radio",
+    section: "TEPT — Sintomas Intrusivos",
+    text: "Depois do trauma, você passou a ter lembranças indesejadas, repetitivas e invasivas sobre o que aconteceu?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "9",
+    type: "radio",
+    section: "TEPT — Sintomas Intrusivos",
+    text: "As lembranças do trauma aparecem mesmo quando você não quer pensar no assunto?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "10",
+    type: "radio",
+    section: "TEPT — Sintomas Intrusivos",
+    text: "Você tem pesadelos repetidos relacionados ao trauma, ao tema do trauma ou a sensações parecidas com o que viveu?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "11",
+    type: "radio",
+    section: "TEPT — Sintomas Intrusivos",
+    text: "Você já teve sensação de estar revivendo o trauma, como se aquilo estivesse acontecendo de novo no presente?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "12",
+    type: "radio",
+    section: "TEPT — Sintomas Intrusivos",
+    text: "Você já teve flashbacks, imagens, cenas, sons, cheiros ou sensações corporais que pareciam trazer o trauma de volta?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "13",
+    type: "radio",
+    section: "TEPT — Sintomas Intrusivos",
+    text: "Quando algo lembra o trauma, você sente sofrimento emocional intenso, como medo, angústia, raiva, vergonha, culpa ou desespero?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "14",
+    type: "radio",
+    section: "TEPT — Sintomas Intrusivos",
+    text: "Quando algo lembra o trauma, seu corpo reage como se estivesse em perigo, com coração acelerado, suor, tremores, falta de ar, tensão, náusea ou sensação de pânico?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"7",
-  section:"TEPT — Evitação",
-  type:"radio",
-  text:"Evita pensamentos ou sentimentos relacionados ao trauma?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
-{
-  name:"8",
-  section:"TEPT — Evitação",
-  type:"radio",
-  text:"Evita lugares, pessoas ou situações que lembram o evento?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
+  {
+    name: "15",
+    type: "radio",
+    section: "TEPT — Evitação",
+    text: "Você tenta evitar pensamentos, lembranças ou sentimentos relacionados ao trauma?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "16",
+    type: "radio",
+    section: "TEPT — Evitação",
+    text: "Você evita falar sobre o trauma porque isso desperta sofrimento, medo, raiva, vergonha, culpa ou sensação de descontrole?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "17",
+    type: "radio",
+    section: "TEPT — Evitação",
+    text: "Você evita lugares, pessoas, conversas, objetos, datas, sons, cheiros, notícias, filmes ou situações que lembrem o trauma?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "18",
+    type: "radio",
+    section: "TEPT — Evitação",
+    text: "Você mudou sua rotina para não passar por locais, situações ou contatos que possam lembrar o trauma?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "19",
+    type: "radio",
+    section: "TEPT — Evitação",
+    text: "Você evita atividades que antes fazia porque elas passaram a parecer perigosas, desconfortáveis ou associadas ao trauma?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "20",
+    type: "radio",
+    section: "TEPT — Evitação",
+    text: "Você tenta se manter ocupado, distraído ou emocionalmente anestesiado para não entrar em contato com lembranças do trauma?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"9",
-  section:"TEPT — Cognição e Humor",
-  type:"radio",
-  text:"Crenças negativas persistentes sobre si mesmo ou sobre o mundo após o evento?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
-{
-  name:"10",
-  section:"TEPT — Cognição e Humor",
-  type:"radio",
-  text:"Distanciamento emocional ou dificuldade de sentir emoções positivas?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
+  {
+    name: "21",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você passou a ter dificuldade de lembrar partes importantes do que aconteceu, sem que isso seja explicado por álcool, drogas, pancada na cabeça ou desmaio?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "22",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você passou a acreditar de forma persistente que está permanentemente inseguro, quebrado, fraco, culpado, sujo, incapaz ou sem valor?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "23",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você passou a acreditar que o mundo é totalmente perigoso, que ninguém é confiável ou que algo ruim pode acontecer a qualquer momento?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "24",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Você se culpa pelo trauma ou pelas consequências dele, mesmo quando racionalmente sabe que talvez não tivesse controle sobre a situação?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "25",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Você culpa outra pessoa pelo trauma ou pelas consequências dele de forma persistente, mesmo quando isso ocupa muito espaço emocional na sua vida?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "26",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você passou a sentir medo, culpa, vergonha, raiva, tristeza ou horror de forma persistente?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "27",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você perdeu interesse por atividades, pessoas, planos ou coisas que antes eram importantes para você?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "28",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você passou a se sentir distante, desligado ou emocionalmente separado das outras pessoas?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "29",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você passou a ter dificuldade de sentir amor, alegria, calma, prazer, esperança ou conexão emocional com outras pessoas?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "30",
+    type: "radio",
+    section: "TEPT — Alterações Cognitivas e Humor",
+    text: "Depois do trauma, você passou a se sentir emocionalmente anestesiado, como se estivesse funcionando no automático ou sem sentir plenamente as coisas?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"11",
-  section:"TEPT — Hiperativação",
-  type:"radio",
-  text:"Hipervigilância ou sensação constante de estar em alerta?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
-{
-  name:"12",
-  section:"TEPT — Hiperativação",
-  type:"radio",
-  text:"Resposta de sobressalto exagerada ou irritabilidade frequente?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
-{
-  name:"13",
-  section:"TEPT — Hiperativação",
-  type:"radio",
-  text:"Problemas persistentes de sono ou concentração após o trauma?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
+  {
+    name: "31",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você ficou mais irritado, explosivo ou com raiva intensa por motivos que antes não provocariam tanta reação?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "32",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você passou a ter explosões verbais, agressividade, vontade de atacar, quebrar objetos ou reagir de forma desproporcional?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "33",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você passou a agir de forma mais imprudente ou autodestrutiva, colocando sua segurança, saúde, dinheiro, relacionamentos ou vida em risco?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "34",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você passou a ficar em estado de alerta constante, como se precisasse vigiar o ambiente para evitar perigo?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "35",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você passou a observar saídas, pessoas, barulhos, movimentos ou sinais de ameaça com frequência exagerada?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "36",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você passou a se assustar facilmente com barulhos, toques, movimentos inesperados, aproximações ou mudanças no ambiente?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "37",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você passou a ter dificuldade importante para se concentrar por causa de tensão, alerta, lembranças, ansiedade ou sensação de perigo?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "38",
+    type: "radio",
+    section: "TEPT — Hiperativação e Reatividade",
+    text: "Depois do trauma, você passou a ter dificuldade para dormir, como insônia, sono leve, despertares frequentes, pesadelos ou medo de dormir?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"14",
-  section:"TEPT — Dissociativo",
-  type:"radio",
-  text:"Sensação de estar desligado do próprio corpo ou da realidade (despersonalização/desrealização)?",
-  options:YNP,
-  scale:"YNP"
-},
+  {
+    name: "39",
+    type: "radio",
+    section: "TEPT — Duração",
+    text: "Os sintomas relacionados ao trauma duraram mais de 1 mês após o evento traumático?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "40",
+    type: "radio",
+    section: "TEPT — Duração",
+    text: "Os sintomas relacionados ao trauma continuam presentes atualmente ou retornam em fases de estresse, contato com gatilhos ou lembranças do evento?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "41",
+    type: "radio",
+    section: "TEPT — Duração",
+    text: "Os sintomas começaram ou pioraram depois do evento traumático, em vez de já existirem da mesma forma antes dele?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"15",
-  section:"Estresse Agudo",
-  type:"radio",
-  text:"Esses sintomas começaram nas primeiras semanas após o evento traumático?",
-  options:YNP,
-  scale:"YNP"
-},
+  {
+    name: "42",
+    type: "radio",
+    section: "TEPT — Prejuízo Funcional",
+    text: "Os sintomas relacionados ao trauma prejudicam sua vida familiar, social, afetiva, profissional, acadêmica, financeira ou sua rotina diária?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "43",
+    type: "radio",
+    section: "TEPT — Prejuízo Funcional",
+    text: "Por causa dos sintomas, você deixou de fazer coisas importantes, como trabalhar, estudar, sair, dirigir, se relacionar, cuidar da casa ou cuidar de si mesmo?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "44",
+    type: "radio",
+    section: "TEPT — Prejuízo Funcional",
+    text: "Os sintomas relacionados ao trauma causam sofrimento emocional importante, mesmo quando você consegue manter parte da rotina?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "45",
+    type: "radio",
+    section: "TEPT — Prejuízo Funcional",
+    text: "Você sente que sua vida ficou limitada, menor ou mais controlada pelo medo depois do trauma?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"16",
-  section:"Transtorno de Ajustamento",
-  type:"radio",
-  text:"Sintomas emocionais ou comportamentais surgiram após estressor identificável (perda, mudança, conflito)?",
-  options:YNP,
-  scale:"YNP"
-},
-{
-  name:"17",
-  section:"Transtorno de Ajustamento",
-  type:"radio",
-  text:"Os sintomas começaram dentro de três meses após esse estressor?",
-  options:YNP,
-  scale:"YNP"
-},
+  {
+    name: "46",
+    type: "radio",
+    section: "TEPT — Sintomas Dissociativos",
+    text: "Quando lembra do trauma ou passa por situações de estresse, você sente que está fora do próprio corpo, como se estivesse observando tudo de longe?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "47",
+    type: "radio",
+    section: "TEPT — Sintomas Dissociativos",
+    text: "Quando lembra do trauma ou passa por situações de estresse, você sente que o mundo parece estranho, distante, artificial, irreal ou como se estivesse em um sonho?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "48",
+    type: "radio",
+    section: "TEPT — Sintomas Dissociativos",
+    text: "Em situações que lembram o trauma, você sente desligamento, apagão emocional, sensação de irrealidade ou perda parcial da noção do que está acontecendo?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"18",
-  section:"Luto Prolongado",
-  type:"radio",
-  text:"Perda de pessoa próxima há mais de 12 meses com saudade intensa persistente?",
-  options:YNP,
-  scale:"YNP"
-},
-{
-  name:"19",
-  section:"Luto Prolongado",
-  type:"radio",
-  text:"Dificuldade significativa em retomar a vida ou redefinir objetivos após a perda?",
-  options:FREQ5,
-  scale:"FREQ5"
-},
+  {
+    name: "49",
+    type: "radio",
+    section: "TEPT — Expressão Tardia",
+    text: "Os sintomas mais fortes relacionados ao trauma apareceram apenas meses depois do evento, mesmo que algum sofrimento já existisse antes?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "50",
+    type: "radio",
+    section: "TEPT — Expressão Tardia",
+    text: "Houve um período em que você parecia funcionar relativamente bem após o trauma, mas depois os sintomas aumentaram de forma importante?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"20",
-  section:"Funcionamento",
-  type:"radio",
-  text:"Esses sintomas interferem no trabalho, estudo ou relações pessoais?",
-  options:YNP,
-  scale:"YNP"
-},
+  {
+    name: "51",
+    type: "radio",
+    section: "TEPT — Gatilhos",
+    text: "Certos cheiros, sons, lugares, datas, horários, roupas, notícias, imagens ou tipos de pessoa despertam reações emocionais ou corporais ligadas ao trauma?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "52",
+    type: "radio",
+    section: "TEPT — Gatilhos",
+    text: "Você sente que seu corpo reage aos gatilhos antes mesmo de conseguir entender racionalmente o que está acontecendo?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "53",
+    type: "radio",
+    section: "TEPT — Gatilhos",
+    text: "Quando encontra algo que lembra o trauma, você tem vontade imediata de fugir, se esconder, se defender, congelar ou se afastar?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
 
-{
-  name:"21",
-  section:"Risco",
-  type:"radio",
-  text:"Pensamentos de morte, suicídio ou comportamentos autodestrutivos após o evento?",
-  options:YNP,
-  scale:"YNP"
-}
+  {
+    name: "54",
+    type: "radio",
+    section: "TEPT — Segurança e Risco",
+    text: "Depois do trauma, você passou a ter pensamentos de morte, vontade de desaparecer, ideias suicidas ou sensação de que não vale mais a pena viver?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "55",
+    type: "radio",
+    section: "TEPT — Segurança e Risco",
+    text: "Depois do trauma, você passou a se machucar de propósito, se colocar em situações perigosas ou agir de forma autodestrutiva para aliviar sofrimento?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "56",
+    type: "radio",
+    section: "TEPT — Segurança e Risco",
+    text: "Atualmente, existe risco de você tentar suicídio, se ferir, agir impulsivamente ou colocar sua vida em perigo por causa do sofrimento relacionado ao trauma?",
+    options: SEVER4,
+    scale: "SEVER4",
+    reverse: false,
+    required: false
+  },
+
+  {
+    name: "57",
+    type: "radio",
+    section: "TEPT — Diferencial com Estresse Agudo",
+    text: "Os sintomas relacionados ao trauma duraram menos de 1 mês e depois melhoraram de forma significativa?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "58",
+    type: "radio",
+    section: "TEPT — Diferencial com Estresse Agudo",
+    text: "Os sintomas começaram logo após o trauma e ainda estão dentro do primeiro mês desde que o evento aconteceu?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+
+  {
+    name: "59",
+    type: "radio",
+    section: "TEPT — Diferencial e Exclusões",
+    text: "Os sintomas aparecem apenas quando você usa álcool, drogas, estimulantes, calmantes, antidepressivos, medicações ou outras substâncias?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "60",
+    type: "radio",
+    section: "TEPT — Diferencial e Exclusões",
+    text: "Os sintomas começaram após uma condição médica, neurológica, hormonal, crise convulsiva, traumatismo craniano ou outro problema físico importante?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "61",
+    type: "radio",
+    section: "TEPT — Diferencial e Exclusões",
+    text: "As lembranças, pesadelos ou reações de medo não têm ligação clara com um evento traumático específico ou com situações que lembrem esse evento?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "62",
+    type: "radio",
+    section: "TEPT — Diferencial e Exclusões",
+    text: "Sua ansiedade principal acontece em muitas áreas da vida, sem estar especialmente ligada a trauma, ameaça, lembranças ou gatilhos específicos?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "63",
+    type: "radio",
+    section: "TEPT — Diferencial e Exclusões",
+    text: "Seus sintomas principais são tristeza, perda de prazer, culpa, baixa energia e desesperança, sem lembranças intrusivas, evitação ou hiperalerta ligados ao trauma?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "64",
+    type: "radio",
+    section: "TEPT — Diferencial e Exclusões",
+    text: "Suas crises emocionais são mais ligadas a rejeição, abandono, conflitos ou instabilidade nos relacionamentos do que a lembranças ou gatilhos de um trauma específico?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "65",
+    type: "radio",
+    section: "TEPT — Diferencial e Exclusões",
+    text: "Você já tinha sintomas parecidos antes do evento traumático, sem piora clara depois dele?",
+    options: YNP,
+    scale: "YNP",
+    reverse: false,
+    required: false
+  },
+
+  {
+    name: "66",
+    type: "radio",
+    section: "TEPT — Curso Clínico",
+    text: "Desde o trauma, você sente que sua personalidade, segurança, confiança nas pessoas ou forma de ver o mundo mudou de maneira persistente?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "67",
+    type: "radio",
+    section: "TEPT — Curso Clínico",
+    text: "Você percebe que os sintomas pioram em períodos de estresse, conflitos, datas importantes, contato com pessoas específicas ou exposição a situações parecidas com o trauma?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  },
+  {
+    name: "68",
+    type: "radio",
+    section: "TEPT — Curso Clínico",
+    text: "Você sente que evita lembrar, falar ou elaborar o trauma, mas ao mesmo tempo ele continua interferindo na sua vida?",
+    options: FREQ5,
+    scale: "FREQ5",
+    reverse: false,
+    required: false
+  }
 ];
 
 const INDICATORS_CONFIG = {};
